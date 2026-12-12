@@ -8,9 +8,9 @@ Tests whether AlphaMissense pathogenicity scores, conservation scores (phyloP), 
 
 
 ##Folders
--scripts/ : Python and bash scripts
--results/ : figures and tables with summary results
--clean/   : Processed data files
+scripts/ : Python and bash scripts
+results/ : figures and tables with summary results
+clean/   : Processed data files
 
 
 ## Data Sources Used
