@@ -29,4 +29,4 @@ Python 3.10.12, pandas 2.3.3, NumPy 2.2.6, SciPy 1.15.3, scikit-learn 1.7.2, mat
 AlphaMissense predicted pathogenicity scores differed by severity and was associated with PKU severity while conservation and residue burial were not associated with PKU severity. Random forest model trained on these three features had a balanced accuracy of 0.39 while the baseline model trained only on AlphaMissense had balanced accuracy of 0.41. Both models had balanced accuracies that were slightly better than chance (0.33). 
 
 AI-Use disclaimer:
-Used Claude Opus 5.5 model to debug code errors, for planning the different tasks and for feedback on code and findings. All the analyses were ran by the author themselves. 
+Used Claude Opus 5.5 and Sonnet 5.5 models to debug code errors, for planning the different tasks and for feedback on code and findings. All the analyses were ran by the author themselves. 
