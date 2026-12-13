@@ -19,7 +19,7 @@ Tests whether AlphaMissense pathogenicity scores, conservation scores (phyloP), 
 - GTEx (v11) : accessed Nov 30, 2026
 - 1000 Genomes: high-coverage panel | 2022 release | GRCh38
 - AlphaMissense : AlphaMissense_aa_substitutions.tsv.gz
-- AlphaFold DB : PAH protein structure (AF-P00439-F1-model_v6
+- AlphaFold DB : PAH protein structure (AF-P00439-F1-model_v6)
 - APV labels: Garbade et al. (2019) , Table 2 (see paper using the DOI link in references of report)
 
 ## Software
